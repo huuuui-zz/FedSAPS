@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Datasets & generated outputs
+data/
+results/
+figures/
+overleaf_tables.tex
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
