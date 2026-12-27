@@ -1,4 +1,3 @@
-"""Statistical aggregation & paired significance testing for all FedSAPS revision batches."""
 import argparse
 import json
 from pathlib import Path
