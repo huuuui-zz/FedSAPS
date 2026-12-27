@@ -1,4 +1,3 @@
-"""Lightweight MobileNetV2 model and standardized train/eval utilities for FedSAPS revision."""
 import copy
 import torch
 import torch.nn as nn
