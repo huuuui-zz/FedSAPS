@@ -1,13 +1,3 @@
-"""
-Fast GPU-accelerated synchronous Federated Learning simulator for FedSAPS.
-
-Supports:
-  - Deterministic seeding across methods (shared data split, init weights, dropout & system profiles)
-  - Beta(2,5) heterogeneous per-client dropout modeling
-  - Log-normal system heterogeneity (compute speed + bandwidth -> round wall-clock time & timeout deadline)
-  - Exact fairness metrics (Gini, Jain's index, CDF selection counts) computed from the same run logs
-  - Resume-safe JSON + CSV output
-"""
 import copy
 import csv
 import json
