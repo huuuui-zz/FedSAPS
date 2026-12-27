@@ -1,19 +1,3 @@
-"""
-Master batch runner for FedSAPS revision experiments.
-
-Supports automatic checkpoint/resume (skips runs with existing summary.json),
-real-time ETA logging, and configurable GPU worker parallelism.
-
-Usage:
-  python run_experiments.py --batch A1 --workers 3
-  python run_experiments.py --batch A2 --workers 2
-  python run_experiments.py --batch B1 --workers 2
-  python run_experiments.py --batch B2 --workers 2
-  python run_experiments.py --batch B3 --workers 3
-  python run_experiments.py --batch B4 --workers 2
-  python run_experiments.py --batch C1 --workers 2
-  python run_experiments.py --batch C2 --workers 2
-"""
 import argparse
 import json
 import time
