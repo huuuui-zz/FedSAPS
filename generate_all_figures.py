@@ -1,11 +1,3 @@
-"""
-Automated publication-grade figure generator for FedSAPS.
-
-Generates all experimental figures (Figures 2 through 14) directly from the saved
-8-batch JSON results in `./results/`, ensuring full consistency between figures and tables.
-
-Outputs both vector PDF and 600 DPI PNG into `./figures/`.
-"""
 import json
 from pathlib import Path
 from typing import Dict, List, Tuple
