@@ -1,7 +1,3 @@
-"""
-Generate Overleaf-ready LaTeX tables directly from verified JSON results.
-Zero manual copy-paste; guarantees 100% numeric consistency with figures.
-"""
 import json
 from pathlib import Path
 import numpy as np
